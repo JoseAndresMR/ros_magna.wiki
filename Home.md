@@ -4,8 +4,8 @@ Contents:
 
 * What is ROS-MAGNA
 
-* [Build and Install](https://github.com/JoseAndresMR/ros_magna/wiki/Build-and-Install)
+* [Install](https://github.com/JoseAndresMR/ros_magna/wiki/Install)
 
-* Use guide
+* [User-guide](https://github.com/JoseAndresMR/ros_magna/wiki/User-guide)
 
 * Doxygen documentation
