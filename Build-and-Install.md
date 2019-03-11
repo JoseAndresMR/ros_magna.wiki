@@ -17,10 +17,11 @@ $ cd ~/catkin_ws
 $ catkin build
 ```
 
+[UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path.
 
-### Path spliner and follower
+### ORCA: collision-avoidance
 
-[UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path. Further instructions of its use may be found in ???.
+[RVO2](http://gamma.cs.unc.edu/RVO2/) is a library for Reciprocal Collision Avoidance for Real-Time Multi-Agents. Its Python interface for 3D agents is available on the [GitHub repository](https://github.com/snape/RVO2-3D/).
 
 ## Downloading and compiling the source
 
