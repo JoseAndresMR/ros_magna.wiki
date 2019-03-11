@@ -21,7 +21,7 @@ $ cd ~/catkin_ws
 $ catkin build
 ```
 
-[Optional] [UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path.
+[Optional] [UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used to improve the navigation performance while following a known waypoint path.
 
 ### ORCA: collision-avoidance [Optional]
 
