@@ -33,6 +33,9 @@ The ROS-MAGNA repository contains a folder with a set of packages. These package
 
 ```
 $ cd ~/catkin_ws/src
+$ mkdir magna
+$ mkdir Data_Storage
+$ cd magna
 $ git clone https://github.com/JoseAndresMR/ros_magna.git
 $ cd ~/catkin_ws
 $ catkin build
