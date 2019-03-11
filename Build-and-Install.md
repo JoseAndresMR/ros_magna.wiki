@@ -4,9 +4,13 @@ There are no binary distributions for ROS-MAGNA, so you need to download the sou
 
 ## Dependencies
 
+### SMACH
+
+[SMACH](http://wiki.ros.org/smach) is a ROS library for State Machines definition and instrospection.
+
 ### Unmanned Aircraft Vehicles
 
-The GRVC-UAL Abstraction Layer is employed as interface to mange the commands to the autopilot of the UAS. The instructions for its installation may be found in [UAL installation](https://github.com/grvcTeam/grvc-ual/wiki/How-to-build-and-install-grvc-ual#building-in-linux).
+The [GRVC-UAV Abstraction Layer](https://github.com/grvcTeam/grvc-ual) is employed as interface to mange the commands to the autopilot of the UAS. The instructions for the installation of its ROS-MAGNA branch may be found in [UAL installation](https://github.com/grvcTeam/grvc-ual/wiki/How-to-build-and-install-grvc-ual#building-in-linux).
 
 Once followed, it is required to change the branch:
 
@@ -17,9 +21,9 @@ $ cd ~/catkin_ws
 $ catkin build
 ```
 
-[UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path.
+[Optional] [UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path.
 
-### ORCA: collision-avoidance
+### ORCA: collision-avoidance [Optional]
 
 [RVO2](http://gamma.cs.unc.edu/RVO2/) is a library for Reciprocal Collision Avoidance for Real-Time Multi-Agents. Its Python interface for 3D agents is available on the [GitHub repository](https://github.com/snape/RVO2-3D/).
 
