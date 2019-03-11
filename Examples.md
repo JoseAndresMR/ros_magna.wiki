@@ -1,6 +1,8 @@
 # Worlds and Missions examples
 
-## Example 1: Simulation of 2 PX4 Iris. UAS 1 Follows a path, UAS 2 follows UAS 1 at different relative positions.
+## Example 1:
+
+Simulation of 2 PX4 Iris. UAS 1 Follows a path, UAS 2 follows UAS 1 at different relative positions.
 
 1. Open /magna/Code/Scripts/Manager.py
 2. Change some values of world_definition dictionary at the top of the script:
