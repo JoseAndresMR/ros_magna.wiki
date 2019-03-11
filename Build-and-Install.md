@@ -4,19 +4,32 @@ There are no binary distributions for ROS-MAGNA, so you need to download the sou
 
 ## Dependencies
 
-The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading and compiling the source". If not, follow the instructions in Create a ROS Workspace.
+### Unmanned Aircraft Vehicles
 
-We will assume you are creating your workspace in the ~/catkin_ws folder.
+The GRVC-UAL Abstraction Layer is employed as interface to mange the commands to the autopilot of the UAS. The instructions for its installation may be found in [UAL installation](https://github.com/grvcTeam/grvc-ual/wiki/How-to-build-and-install-grvc-ual#building-in-linux).
+
+Once followed, it is required to change the branch:
+
+```
+$ cd ~/catkin_ws/src/grvc-ual
+$ git checkout ros_magna
+$ cd ~/catkin_ws
+$ catkin build
+```
+
+
+### Path spliner and follower
+
+[UAV Path Manager](https://github.com/hecperleo/uav_path_manager) may be used improve the navigation performance while following a known waypoint path. Further instructions of its use may be found in ???.
 
 ## Downloading and compiling the source
 
 The ROS-MAGNA repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. Follow this instructions to correctly download and compile the source:
 
-`$ cd ~/catkin_ws/src`
-
-`$ git clone https://github.com/JoseAndresMR/ros_magna.git`
-
-`$ cd ~/catkin_ws`
-
-`$ catkin build`
+```
+$ cd ~/catkin_ws/src
+$ git clone https://github.com/JoseAndresMR/ros_magna.git
+$ cd ~/catkin_ws
+$ catkin build
+```
 
