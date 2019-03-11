@@ -2,7 +2,7 @@ There are no binary distributions for ROS-MAGNA, so you need to download the sou
 
 # Building in LINUX
 
-## Creating your workspace
+## Dependencies
 
 The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading and compiling the source". If not, follow the instructions in Create a ROS Workspace.
 
@@ -12,8 +12,11 @@ We will assume you are creating your workspace in the ~/catkin_ws folder.
 
 The ROS-MAGNA repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. Follow this instructions to correctly download and compile the source:
 
-`$ cd ~/catkin_ws/src
-$ git clone https://github.com/AlejandroCastillejo/grvc-ual.git
-$ cd ~/catkin_ws
-$ catkin build`
+`$ cd ~/catkin_ws/src`
+
+`$ git clone https://github.com/JoseAndresMR/ros_magna.git`
+
+`$ cd ~/catkin_ws`
+
+`$ catkin build`
 
