@@ -35,7 +35,13 @@ This is the top level. Every element of the world descends from it.
 
 ### Volume
 
+The elements positioned on the full world are gathered in volumes, all referenced to a common frame.
 
+| Feature | Definition |
+|     :---:    |     :---:      |
+| name | Maximum limits on three axes referred to the global origin |
+| prefix | List of sets of geometries |
+ prefix | List of sets of geometries |
 
 
 ## Mission definition
