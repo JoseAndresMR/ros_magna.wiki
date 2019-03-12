@@ -100,7 +100,7 @@ States:
 | state_type | One of the implemented types of the SMACH state |
 | name | Unique identifier |
 | parameters | Inputs to the execution of the state |
-| outcomes | Pointer to next states |
+| outcomes | Pointer to other states/SM |
 |  |  |
 |  |  |
 |  |  |
@@ -116,7 +116,7 @@ State Machines:
 | occurencies | List of element SMACH elements |
 | outcome_cb | [optional] Auxiliar autput selection function |
 | occurrencies_outcome_map | [only for Concurrences] Outcome selection from internal outcomes |
-| outcomes | Pointer to next states |
+| outcomes | Pointer to other states/SM |
 
 
 # UAV configuration
