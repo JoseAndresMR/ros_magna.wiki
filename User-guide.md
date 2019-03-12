@@ -4,7 +4,7 @@
 
 The parameters that define the general aspects of the mission to accomplish are defined in the main script of the master node under the dictionary variable "hyperparameters".
 
-| Key | Definition |
+| Hyperparameter | Definition |
 |     :---:    |     :---:      |
 | world  | Name of the folder where world definition is |
 | subworld  | Name of JSON file inside the specified world folder |
@@ -22,7 +22,20 @@ The parameters that define the general aspects of the mission to accomplish are 
 
 ## World definition
 
-The world structure follows a tree definition implemented in JSON format. Each tree depth level is concerned with a 
+The world structure follows a tree definition implemented in JSON format. Each tree depth level has particular features to be defined gathers its child elements. Those levels and its definition are:
+
+### Scenario
+
+This is the top level. Every element of the world descends from it.
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| world_boundaries  | Maximum limits on three axes referred to the global origin |
+| volumes | List of sets of geometries |
+
+### Volume
+
+
 
 
 ## Mission definition
