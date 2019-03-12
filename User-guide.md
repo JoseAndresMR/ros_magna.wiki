@@ -78,3 +78,13 @@ Groups of poses arranged in a logical distribution used to locate obstacles or F
 
 
 ## UAV configuration
+
+Each UAV aircraft has a sort of features associated to its nature.
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| autopilot | Company builder of its navigation software|
+| ual_use | Availability to use UAL |
+| safety_radius | Minimum radius to detect collision |
+| max_speed | Maximum velocity module the UAV should reach |
+| Specifics | Features concerning a single autopilot or aircraft |
