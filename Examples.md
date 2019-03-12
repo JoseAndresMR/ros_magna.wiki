@@ -20,25 +20,23 @@ Terminal 2:
 
 Simulation of 2 PX4 Iris. UAS 1 Follows a path, UAS 2 follows UAS 1 at different relative positions.
 
-```
-**Key**                 **Value**
- world :                Delivery
- subission :            Delivery
- mission :              Delivery
- submission:      2UAVs_follow_ap_safe
- n_uav:                    2
-```
+| Key | Value |
+|     :---:    |     :---:      |
+| 'world'  | 'Delivery'     |
+| 'subworld'  | 'Delivery'     |
+| 'mission'  | 'Delivery'     |
+| 'submission'  | '2UAVs_follow_ap_safe'   |
+| 'n_uav'  | 2   |
 
 
 ## Example 2:
 
 Simulation of 3 PX4 Typhoon. Every UAS takes off, lifts to a security height, moves to a different panel area, performs a zigzag and comes back to home to land.
 
-```
-**Key**                 **Value**
- world :                SolarPlant
- subission :        Canamero3Scaled008
- mission :              SolarPlant
- submission:       3UAVs_inspection_safe
- n_uav:                    3
-```
+| Key | Value |
+|     :---:    |     :---:      |
+| 'world'  | 'SolarPlant'     |
+| 'subworld'  | 'Canamero3Scaled008'     |
+| 'mission'  | 'SolarPlant'     |
+| 'submission'  | '3UAVs_inspection_safe'   |
+| 'n_uav'  | 3   |
