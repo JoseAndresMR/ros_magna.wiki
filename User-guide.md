@@ -22,6 +22,8 @@ The parameters that define the general aspects of the mission to accomplish are 
 
 ## World definition
 
+The world structure follows a tree definition implemented in JSON format. Each tree depth level is concerned with a 
+
 
 ## Mission definition
 
