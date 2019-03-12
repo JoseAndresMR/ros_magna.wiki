@@ -101,9 +101,6 @@ States:
 | name | Unique identifier |
 | parameters | Inputs to the execution of the state |
 | outcomes | Pointer to other states/SM |
-|  |  |
-|  |  |
-|  |  |
 
 State Machines:
 
