@@ -39,9 +39,39 @@ The elements positioned on the full world are gathered in volumes, all reference
 
 | Feature | Definition |
 |     :---:    |     :---:      |
-| name | Maximum limits on three axes referred to the global origin |
-| prefix | List of sets of geometries |
- prefix | List of sets of geometries |
+| name | Unique identification |
+| prefix | Short identification to differenciate its elements|
+| origin | Volume frame location referenced to global frame |
+| geometries | List of shapes inside the volume |
+
+### Geometries
+
+Related to a specific shape, spatial distribution of obstacles and Free Space Points (FSP) accessible for mission.
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| name | Unique identification |
+| prefix | Short identification to differenciate its elements |
+| shape | Geometric elemental shape  |
+| origin | Frame location referenced to volume frame |
+| dimensions | Characteristic dimensions of the specified shape |
+| color | RGB for visualisation marker |
+| alpha | Transparency for visualisation marker |
+| poses_sets | Spatial distribution of obstacles and FSP |
+
+
+### Poses sets
+
+Groups of poses arranged in a logical distribution used to locate obstacles or FSP.
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| type | Logical distribution of the set |
+| use | Whether obstacle or FSP |
+| poses_orientation | Orientation of every pose |
+| set_orientation | General set orientation if required |
+| obstacles_shape | Only for obstacles use |
+| obstacles_dimensions | Only for obstacles use |
 
 
 ## Mission definition
