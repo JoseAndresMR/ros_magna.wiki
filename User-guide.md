@@ -1,6 +1,4 @@
-# User guide
-
-## Hyperparameters
+# Hyperparameters
 
 The parameters that define the general aspects of the mission to accomplish are defined in the main script of the master node under the dictionary variable "hyperparameters".
 
@@ -20,11 +18,11 @@ The parameters that define the general aspects of the mission to accomplish are 
 |smach_view| Flag to decide if smach introspector is actived|
 
 
-## World definition
+# World definition
 
 The world structure follows a tree definition implemented in JSON format. Each tree depth level has particular features to be defined gathers its child elements. Those levels and its definition are:
 
-### Scenario
+## Scenario
 
 This is the top level. Every element of the world descends from it.
 
@@ -33,7 +31,7 @@ This is the top level. Every element of the world descends from it.
 | world_boundaries  | Maximum limits on three axes referred to the global origin |
 | volumes | List of sets of geometries |
 
-### Volume
+## Volume
 
 The elements positioned on the full world are gathered in volumes, all referenced to a common frame.
 
@@ -44,7 +42,7 @@ The elements positioned on the full world are gathered in volumes, all reference
 | origin | Volume frame location referenced to global frame |
 | geometries | List of shapes inside the volume |
 
-### Geometries
+## Geometries
 
 Related to a specific shape, spatial distribution of obstacles and Free Space Points (FSP) accessible for mission.
 
@@ -60,7 +58,7 @@ Related to a specific shape, spatial distribution of obstacles and Free Space Po
 | poses_sets | Spatial distribution of obstacles and FSP |
 
 
-### Poses sets
+## Poses sets
 
 Groups of poses arranged in a logical distribution used to locate obstacles or FSP.
 
@@ -74,12 +72,56 @@ Groups of poses arranged in a logical distribution used to locate obstacles or F
 | obstacles_dimensions | Only for obstacles use |
 
 
-## Mission definition
+# Mission definition
+
+A JSON file describes the UAVs that take part on the mission and the State Machine that implement it.
+
+## UAVs
+
+A list containing the features of each drone.
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| ID | Unique identifier of the UAV |
+| model | Aircraft frame |
+| mode | Simulation level |
+| marker_color | RGB & alpha for visualisation |
+| uav_manager_on_gs | Nodes of aerial segment executed onboard or on the Ground Station |
+
+## Mission state machine
+
+The state machine is a sort of nested states or state machines (SM). The user must define the type, parameters and outcomes that interconect every state and state machine. The general structure to define them is very similar.
+
+States:
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| type | SMACH state type |
+| state_type | One of the implemented types of the SMACH state |
+| name | Unique identifier |
+| parameters | Inputs to the execution of the state |
+| outcomes | Pointer to next states |
+|  |  |
+|  |  |
+|  |  |
+
+State Machines:
+
+| Feature | Definition |
+|     :---:    |     :---:      |
+| type | SMACH SM type |
+| name | Unique identifier |
+| ids | Second identification sorting |
+| var | Variable that takes the value of the ids feature |
+| occurencies | List of element SMACH elements |
+| outcome_cb | [optional] Auxiliar autput selection function |
+| occurrencies_outcome_map | [only for Concurrences] Outcome selection from internal outcomes |
+| outcomes | Pointer to next states |
 
 
-## UAV configuration
+# UAV configuration
 
-Each UAV aircraft has a sort of features associated to its nature.
+Each UAV aircraft has a sort of features associated to its nature independently of the mission.
 
 | Feature | Definition |
 |     :---:    |     :---:      |
