@@ -3,7 +3,7 @@
 For every example, the following steps must be accomplished:
 
 1. Open /magna/Code/Scripts/Manager.py
-2. Change some values of world_definition dictionary at the top of the script.
+2. Change some values of hyperparameters dictionary at the top of the script.
 
 3. Execute next lines in two different terminals:
 
