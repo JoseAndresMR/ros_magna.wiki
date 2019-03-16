@@ -2,7 +2,7 @@ Welcome to the ros_magna wiki!
 
 Contents:
 
-* What is ROS-MAGNA
+* [What is ROS-MAGNA](https://github.com/JoseAndresMR/ros_magna/wiki/What-is)
 
 * [Install](https://github.com/JoseAndresMR/ros_magna/wiki/Install)
 
