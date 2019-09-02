@@ -6,7 +6,25 @@ There are no binary distributions for ROS-MAGNA, so you need to download the sou
 
 ### SMACH
 
-[SMACH](http://wiki.ros.org/smach) is a ROS library for State Machines definition and instrospection.
+[SMACH](http://wiki.ros.org/smach) is a ROS library for State Machines definition and introspection.
+
+### RVIZ JSK
+
+ROS-MAGNA makes use of JSK Rviz plugins to enhance visualization.
+```
+$ sudo apt install ros-kinetic-jsk-rviz-plugins
+```
+### Pandas
+Data frames
+```
+$ sudo apt-get install python-pandas
+```
+
+### sympy
+Algebra computing
+```
+$ sudo apt install python-sympy
+```
 
 ### Unmanned Aircraft Vehicles
 
@@ -41,8 +59,4 @@ $ catkin build
 Add the next line to .bashrc
 ```
 $ export PYTHONPATH="${PYTHONPATH}:-catkin_ws-/src/magna/Code/scripts"
-```
-ROS-MAGNA makes use of JSK Rviz plugins to enhance visualization.
-```
-$ sudo apt install ros-kinetic-jsk-rviz-plugins
 ```
