@@ -37,8 +37,12 @@ $ git clone https://github.com/JoseAndresMR/ros_magna.git
 $ cd ros_magna
 $ cd ~/catkin_ws
 $ catkin build
-
-Add the next line to .bashrc
-$ # export PYTHONPATH="${PYTHONPATH}:-catkin_ws-/src/magna/Code/scripts"
 ```
-
+Add the next line to .bashrc
+```
+$ export PYTHONPATH="${PYTHONPATH}:-catkin_ws-/src/magna/Code/scripts"
+```
+ROS-MAGNA makes use of JSK Rviz plugins to enhance visualization.
+```
+$ sudo apt install ros-kinetic-jsk-rviz-plugins
+```
