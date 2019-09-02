@@ -37,5 +37,8 @@ $ git clone https://github.com/JoseAndresMR/ros_magna.git
 $ cd ros_magna
 $ cd ~/catkin_ws
 $ catkin build
+
+Add the next line to .bashrc
+$ # export PYTHONPATH="${PYTHONPATH}:-catkin_ws-/src/magna/Code/scripts"
 ```
 
