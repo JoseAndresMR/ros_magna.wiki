@@ -45,6 +45,8 @@ $ catkin build
 
 [RVO2](http://gamma.cs.unc.edu/RVO2/) is a library for Reciprocal Collision Avoidance for Real-Time Multi-Agents. Its Python interface for 3D agents is available on the [GitHub repository](https://github.com/snape/RVO2-3D/).
 
+[Cython](https://cython.readthedocs.io/en/latest/src/quickstart/install.html) is required for the Python binding of the ORCA library.
+
 ## Downloading and compiling the source
 
 The ROS-MAGNA repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. Follow this instructions to correctly download and compile the source:
