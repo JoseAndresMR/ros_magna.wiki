@@ -43,7 +43,7 @@ $ catkin build
 
 ### ORCA: collision-avoidance [Optional]
 
-[RVO2](http://gamma.cs.unc.edu/RVO2/) is a library for Reciprocal Collision Avoidance for Real-Time Multi-Agents. Its Python interface for 3D agents is available on the [GitHub repository](https://github.com/snape/RVO2-3D/).
+[RVO2](http://gamma.cs.unc.edu/RVO2/) is a library for Reciprocal Collision Avoidance for Real-Time Multi-Agents. Its Python interface for 3D agents is available on the [GitHub repository](https://github.com/mtreml/Python-RVO2-3D/).
 
 [Cython](https://cython.readthedocs.io/en/latest/src/quickstart/install.html) is required for the Python binding of the ORCA library.
 
