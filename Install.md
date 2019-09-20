@@ -26,7 +26,7 @@ Algebra computing
 $ sudo apt install python-sympy
 ```
 
-### Unmanned Aircraft Vehicles
+### Unmanned Aircraft Vehicles (UAV) Abstraction Layer
 
 The [GRVC-UAV Abstraction Layer](https://github.com/grvcTeam/grvc-ual) is employed as interface to mange the commands to the autopilot of the UAS. The instructions for the installation of its ROS-MAGNA branch may be found in [UAL installation](https://github.com/grvcTeam/grvc-ual/wiki/How-to-build-and-install-grvc-ual#building-in-linux).
 
